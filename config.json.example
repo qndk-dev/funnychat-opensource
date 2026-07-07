@@ -1,0 +1,77 @@
+{
+    "token": "MT",
+    "api": "gsk_",
+    "api_url": "https://api.groq.com/openai/v1/",
+    "channel_id": 1284817429305884682,
+    "current_provider": "openai",
+    "model_config": {
+        "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+        "temperature": 0.0,
+        "max_tokens": 4096,
+        "top_p": 1.0
+    },
+    "ollama_config": {
+        "provider_url": "http://127.0.0.1:11434",
+        "model": "qwen2.5:3b",
+        "temperature": 0.7
+    },
+    "gemini_model_config": {
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "top_k": 40
+    },
+    "characters": {
+        "Крош": {
+            "name": "Крош",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466717773959299/1675056570_3-44.jpg?ex=6897a7bc&is=6896563c&hm=fd60ee36a09faca5d655154ce2bf257dea4a19286e22d344aaeb4ec8a53f098d&"
+        },
+        "Ёжик": {
+            "name": "Ёжик",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466718872993792/31eb5e279c24c9e5c5df84097c0161f9.jpg?ex=6897a7bc&is=6896563c&hm=98ddb36d9c49a11fd37a73bc2f8ecc7279acc88e3b8fd2baa13c7dda83fa9e35&"
+        },
+        "Лосяш": {
+            "name": "Лосяш",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466717467902163/f98485d68e5774ae05059333baa98249.jpg?ex=6897a7bc&is=6896563c&hm=8a36fdc651c58d1b5a2b65814e4ebee801bf38326ce19bf5e31e4260692ddb9e&"
+        },
+        "Кар-Карыч": {
+            "name": "Кар-Карыч",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466718294310963/639x320.jpg?ex=6897a7bc&is=6896563c&hm=72550157d62ce38cb80f1981cf4e2374560a5733261d62f150fb6e3ee546d74d&"
+        },
+        "Совунья": {
+            "name": "Совунья",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466719103811684/c65d421860c04b709a7059212a92644a_1.jpg?ex=6897a7bc&is=6896563c&hm=70405db4b1adaf08803de9932f5cedbd6db25aac05ee42f85689b225c3598f91&"
+        },
+        "Нюша": {
+            "name": "Нюша",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466719355342868/1689364230_kartin-papik-pro-p-kartinki-smeshariki-na-plyazhe-37.jpg?ex=6897a7bd&is=6896563d&hm=9471cd8937c5ee96ada76ce674c2a0c67578543c6a5db629d1f7f4b26f2bbd0a&"
+        },
+        "Бараш": {
+            "name": "Бараш",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466719627968565/smeshariki-na-avu-barash-1.webp?ex=6897a7bd&is=6896563d&hm=9d64a8b3b5223b89dc8cd1b40855f04c33bd46cb0d35461cb60a798c002266cf&"
+        },
+        "Копатыч": {
+            "name": "Копатыч",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466718046851183/1697459597_flomaster-top-p-kopatich-iz-smesharikov-risunok-pinterest-26.jpg?ex=6897a7bc&is=6896563c&hm=7884e4cc733339702a13d0edde614de3704e5e008c86cedc8df1c9b06098da14&"
+        },
+        "Пин": {
+            "name": "Пин",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466719967838310/151882-smeshariki-pin-6.jpg?ex=6897a7bd&is=6896563d&hm=f7d68b7e30063b022c7de4ed0344dbcfcfb4fa7d7c22fc0b1a75594a643b5487&"
+        },
+        "Система": {
+            "name": "Система",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466966345191474/console_icon_138727.png?ex=6897a7f7&is=68965677&hm=08b54e7934475849986404b22806ca29a5339b425de66a0b86c6243c96f20ff9&"
+        },
+        "Биби": {
+            "name": "Биби",
+            "avatar_url": "https://static.wikia.nocookie.net/shararam-smeshi/images/9/9c/Magic_Bibi.png/revision/latest?cb=20170530052609&path-prefix=ru"
+        },
+        "ГК-РИКИ": {
+            "name": "ГК-РИКИ",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466966638919711/images_10.jpg?ex=6897a7f8&is=68965678&hm=585add1374389d023b630609654465f08cc70fff52dcc573c551447af100e17e&"
+        },
+        "Трах Трахыч": {
+            "name": "Трах Трахыч",
+            "avatar_url": "https://cdn.discordapp.com/attachments/1367815454013263952/1403466965997191178/1.jpg?ex=6897a7f7&is=68965677&hm=fee110c6b4c30ad620bb5e9ad10e2c7c928206f2b2188fb963ecf96553c81fa7&"
+        }
+    }
+}

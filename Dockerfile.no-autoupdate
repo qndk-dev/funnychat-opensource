@@ -1,0 +1,30 @@
+# Данный DockerFile создан для Workflow. Не удаляйте его и не используйте в продакшене.
+
+FROM python:3.10-slim
+
+# Install git for manual updates only
+RUN apt-get update && \
+    apt-get install -y git && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Copy the repository
+COPY . .
+
+# Install requirements
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Create directories for persistent data
+RUN mkdir -p /app/logs /app/memes
+
+# Simple entrypoint that just runs the bot
+RUN echo '#!/bin/sh\n\
+set -e\n\
+\n\
+echo "Starting bot..."\n\
+exec python core_bot.py' > /app/entrypoint.sh && \
+    chmod +x /app/entrypoint.sh
+
+CMD ["/app/entrypoint.sh"]

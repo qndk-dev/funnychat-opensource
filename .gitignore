@@ -1,0 +1,12 @@
+config.json
+user_data.json
+user_stats.json
+memes/
+__pycache__
+*.pyc
+logs/
+memes/
+.env
+.venv
+venv/
+.DS_Store

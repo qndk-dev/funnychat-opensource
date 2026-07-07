@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  bot:
+    build: .
+    volumes:
+      - ./logs:/app/logs
+      - ./memes:/app/memes
+      - ./user_data.json:/app/user_data.json
+      - ./global_history.json:/app/global_history.json
+      - ~/.ssh/id_ed25519:/root/.ssh/id_ed25519
+    restart: unless-stopped
+    environment:
+      - TZ=UTC
+      - GIT_SSH_COMMAND=ssh -i /root/.ssh/id_ed25519 -o StrictHostKeyChecking=no
+    init: true

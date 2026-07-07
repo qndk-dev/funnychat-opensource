@@ -1,0 +1,10 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+logs/
+memes/
+.env
+.venv
+venv/
+.DS_Store
